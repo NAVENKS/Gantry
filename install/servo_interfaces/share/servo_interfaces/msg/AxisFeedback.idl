@@ -1,0 +1,93 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from servo_interfaces/msg/AxisFeedback.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module servo_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "AxisFeedback.msg — published continuously by motion_controller_node" "\n"
+      "Contains BOTH raw encoder counts AND mm positions for all 3 axes." "\n"
+      "Subscribed by teleop, GUI, logger, or any monitor node.")
+    struct AxisFeedback {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "── Positions ─────────────────────────────────────────────────────────────────" "\n"
+        "X position in millimetres (from home zero)")
+      double pos_x_mm;
+
+      @verbatim (language="comment", text=
+        "Y position in millimetres")
+      double pos_y_mm;
+
+      @verbatim (language="comment", text=
+        "Z position in millimetres")
+      double pos_z_mm;
+
+      @verbatim (language="comment", text=
+        "── Raw encoder counts (what the drive actually reports) ─────────────────────" "\n"
+        "raw X encoder count (absolute, from drive)")
+      int32 enc_x;
+
+      @verbatim (language="comment", text=
+        "raw Y encoder count")
+      int32 enc_y;
+
+      @verbatim (language="comment", text=
+        "raw Z encoder count")
+      int32 enc_z;
+
+      @verbatim (language="comment", text=
+        "── Velocity ─────────────────────────────────────────────────────────────────" "\n"
+        "X velocity in mm/s")
+      double vel_x_mm_s;
+
+      @verbatim (language="comment", text=
+        "Y velocity in mm/s")
+      double vel_y_mm_s;
+
+      @verbatim (language="comment", text=
+        "Z velocity in mm/s")
+      double vel_z_mm_s;
+
+      @verbatim (language="comment", text=
+        "X velocity in counts/s (raw)")
+      int32 vel_x_cnt_s;
+
+      @verbatim (language="comment", text=
+        "Y velocity in counts/s")
+      int32 vel_y_cnt_s;
+
+      @verbatim (language="comment", text=
+        "Z velocity in counts/s")
+      int32 vel_z_cnt_s;
+
+      @verbatim (language="comment", text=
+        "── Drive state ───────────────────────────────────────────────────────────────" "\n"
+        "CiA 402 statusword axis X")
+      uint16 sw_x;
+
+      @verbatim (language="comment", text=
+        "CiA 402 statusword axis Y")
+      uint16 sw_y;
+
+      @verbatim (language="comment", text=
+        "CiA 402 statusword axis Z")
+      uint16 sw_z;
+
+      @verbatim (language="comment", text=
+        "True when |vel_x| > threshold")
+      boolean moving_x;
+
+      boolean moving_y;
+
+      boolean moving_z;
+
+      @verbatim (language="comment", text=
+        "True when any axis is moving")
+      boolean any_moving;
+    };
+  };
+};

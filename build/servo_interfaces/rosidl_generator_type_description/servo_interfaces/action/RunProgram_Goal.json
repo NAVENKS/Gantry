@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "servo_interfaces/action/RunProgram_Goal",
+      "fields": [
+        {
+          "name": "program_json",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "points_json",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "servo_interfaces/action/RunProgram_Goal",
+      "hash_string": "RIHS01_01323ab6a79ec1dad08e5b8f8de0fee9db6773f4386d6fb585266049e165620b"
+    }
+  ]
+}

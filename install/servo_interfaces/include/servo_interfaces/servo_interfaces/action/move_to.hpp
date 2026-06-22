@@ -1,0 +1,12 @@
+// generated from rosidl_generator_cpp/resource/idl.hpp.em
+// generated code does not contain a copyright notice
+
+#ifndef SERVO_INTERFACES__ACTION__MOVE_TO_HPP_
+#define SERVO_INTERFACES__ACTION__MOVE_TO_HPP_
+
+#include "servo_interfaces/action/detail/move_to__struct.hpp"
+#include "servo_interfaces/action/detail/move_to__builder.hpp"
+#include "servo_interfaces/action/detail/move_to__traits.hpp"
+#include "servo_interfaces/action/detail/move_to__type_support.hpp"
+
+#endif  // SERVO_INTERFACES__ACTION__MOVE_TO_HPP_

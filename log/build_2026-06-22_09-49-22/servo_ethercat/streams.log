@@ -1,0 +1,37 @@
+[2.206s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data
+[2.503s] running egg_info
+[2.504s] creating ../../build/servo_ethercat/servo_ethercat.egg-info
+[2.522s] writing ../../build/servo_ethercat/servo_ethercat.egg-info/PKG-INFO
+[2.523s] writing dependency_links to ../../build/servo_ethercat/servo_ethercat.egg-info/dependency_links.txt
+[2.523s] writing entry points to ../../build/servo_ethercat/servo_ethercat.egg-info/entry_points.txt
+[2.523s] writing requirements to ../../build/servo_ethercat/servo_ethercat.egg-info/requires.txt
+[2.523s] writing top-level names to ../../build/servo_ethercat/servo_ethercat.egg-info/top_level.txt
+[2.523s] writing manifest file '../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt'
+[2.566s] reading manifest file '../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt'
+[2.567s] writing manifest file '../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt'
+[2.567s] running build
+[2.567s] running build_py
+[2.567s] creating /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build
+[2.567s] creating /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib
+[2.568s] creating /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib/servo_ethercat
+[2.568s] copying servo_ethercat/ethercat_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib/servo_ethercat
+[2.568s] copying servo_ethercat/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib/servo_ethercat
+[2.568s] running install
+[2.578s] running install_lib
+[2.606s] creating /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat
+[2.606s] copying /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib/servo_ethercat/ethercat_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat
+[2.606s] copying /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build/lib/servo_ethercat/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat
+[2.606s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat/ethercat_node.py to ethercat_node.cpython-312.pyc
+[2.611s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat/__init__.py to __init__.cpython-312.pyc
+[2.612s] running install_data
+[2.612s] creating /home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/ament_index
+[2.612s] creating /home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/ament_index/resource_index
+[2.612s] creating /home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/ament_index/resource_index/packages
+[2.612s] copying resource/servo_ethercat -> /home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/ament_index/resource_index/packages
+[2.612s] copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat
+[2.613s] running install_egg_info
+[2.633s] Copying ../../build/servo_ethercat/servo_ethercat.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat-1.0.0-py3.12.egg-info
+[2.634s] running install_scripts
+[2.769s] Installing ethercat_node script to /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/servo_ethercat
+[2.770s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log'
+[2.808s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data

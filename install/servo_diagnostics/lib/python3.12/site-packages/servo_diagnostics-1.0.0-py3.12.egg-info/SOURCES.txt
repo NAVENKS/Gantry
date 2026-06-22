@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../build/servo_diagnostics/servo_diagnostics.egg-info/PKG-INFO
+../../build/servo_diagnostics/servo_diagnostics.egg-info/SOURCES.txt
+../../build/servo_diagnostics/servo_diagnostics.egg-info/dependency_links.txt
+../../build/servo_diagnostics/servo_diagnostics.egg-info/entry_points.txt
+../../build/servo_diagnostics/servo_diagnostics.egg-info/requires.txt
+../../build/servo_diagnostics/servo_diagnostics.egg-info/top_level.txt
+../../build/servo_diagnostics/servo_diagnostics.egg-info/zip-safe
+resource/servo_diagnostics
+servo_diagnostics/__init__.py
+servo_diagnostics/diagnostic_node.py

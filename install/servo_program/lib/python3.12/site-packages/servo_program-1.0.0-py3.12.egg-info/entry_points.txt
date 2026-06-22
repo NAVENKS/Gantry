@@ -1,0 +1,3 @@
+[console_scripts]
+ngc_parser_node = servo_program.ngc_parser_node:main
+program_executor_node = servo_program.program_executor_node:main

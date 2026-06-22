@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from servo_interfaces/action/MoveTo.action
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module action {
+    struct MoveTo_Goal {
+      double target_x;
+
+      double target_y;
+
+      double target_z;
+
+      double feed_mm_s;
+
+      string label;
+    };
+    struct MoveTo_Result {
+      boolean success;
+
+      double final_x;
+
+      double final_y;
+
+      double final_z;
+
+      double error_x;
+
+      double error_y;
+
+      double error_z;
+    };
+    struct MoveTo_Feedback {
+      double current_x;
+
+      double current_y;
+
+      double current_z;
+    };
+  };
+};

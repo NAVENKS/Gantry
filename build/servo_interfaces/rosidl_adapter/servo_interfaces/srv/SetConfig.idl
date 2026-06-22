@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from servo_interfaces/srv/SetConfig.srv
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module srv {
+    struct SetConfig_Request {
+      string config_json;
+    };
+    struct SetConfig_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

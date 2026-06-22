@@ -1,0 +1,2 @@
+[console_scripts]
+diagnostic_node = servo_diagnostics.diagnostic_node:main

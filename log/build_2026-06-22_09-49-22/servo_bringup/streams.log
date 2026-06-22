@@ -1,0 +1,34 @@
+[0.980s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_bringup': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_bringup build --build-base /home/sabareesan-k-c/servo_ws/build/servo_bringup/build install --record /home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log --single-version-externally-managed install_data
+[1.324s] running egg_info
+[1.325s] creating ../../build/servo_bringup/servo_bringup.egg-info
+[1.344s] writing ../../build/servo_bringup/servo_bringup.egg-info/PKG-INFO
+[1.345s] writing dependency_links to ../../build/servo_bringup/servo_bringup.egg-info/dependency_links.txt
+[1.345s] writing requirements to ../../build/servo_bringup/servo_bringup.egg-info/requires.txt
+[1.345s] writing top-level names to ../../build/servo_bringup/servo_bringup.egg-info/top_level.txt
+[1.345s] writing manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+[1.384s] reading manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+[1.385s] writing manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+[1.385s] running build
+[1.386s] running build_py
+[1.386s] creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build
+[1.386s] creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib
+[1.386s] creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup
+[1.386s] copying servo_bringup/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup
+[1.387s] running install
+[1.394s] running install_lib
+[1.414s] creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup
+[1.414s] copying /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup
+[1.414s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup/__init__.py to __init__.cpython-312.pyc
+[1.415s] running install_data
+[1.415s] creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index
+[1.415s] creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index
+[1.415s] creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index/packages
+[1.415s] copying resource/servo_bringup -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index/packages
+[1.416s] copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup
+[1.416s] creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/launch
+[1.416s] copying launch/servo_system.launch.py -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/launch
+[1.416s] running install_egg_info
+[1.437s] Copying ../../build/servo_bringup/servo_bringup.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup-1.0.0-py3.12.egg-info
+[1.437s] running install_scripts
+[1.574s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log'
+[1.605s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_bringup' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_bringup build --build-base /home/sabareesan-k-c/servo_ws/build/servo_bringup/build install --record /home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log --single-version-externally-managed install_data

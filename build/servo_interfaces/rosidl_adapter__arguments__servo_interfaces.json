@@ -1,0 +1,20 @@
+{
+  "package_name": "servo_interfaces",
+  "non_idl_tuples": [
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:msg/PdoFeedback.msg",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:msg/PdoCommand.msg",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:msg/DriveStatus.msg",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:msg/ProgramStatus.msg",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:msg/AxisFeedback.msg",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/SetMode.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/Jog.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/ParseProgram.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/LoadFile.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/ValidateProgram.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/GetConfig.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:srv/SetConfig.srv",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:action/MoveTo.action",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:action/RunProgram.action",
+    "/home/sabareesan-k-c/servo_ws/src/servo_interfaces:action/HomeAxis.action"
+  ]
+}

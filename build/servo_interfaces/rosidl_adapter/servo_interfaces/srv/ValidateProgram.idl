@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from servo_interfaces/srv/ValidateProgram.srv
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module srv {
+    struct ValidateProgram_Request {
+      string ngc_text;
+    };
+    struct ValidateProgram_Response {
+      boolean valid;
+
+      sequence<string> errors;
+    };
+  };
+};

@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from servo_interfaces/msg/DriveStatus.msg
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module msg {
+    struct DriveStatus {
+      boolean servo_on;
+
+      boolean halted;
+
+      boolean sto;
+
+      boolean server_on;
+
+      uint16 sw_x;
+
+      uint16 sw_y;
+
+      uint16 sw_z;
+
+      string status_text;
+    };
+  };
+};

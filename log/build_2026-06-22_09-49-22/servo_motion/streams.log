@@ -1,0 +1,45 @@
+[2.202s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_motion': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data
+[2.484s] running egg_info
+[2.484s] creating ../../build/servo_motion/servo_motion.egg-info
+[2.502s] writing ../../build/servo_motion/servo_motion.egg-info/PKG-INFO
+[2.503s] writing dependency_links to ../../build/servo_motion/servo_motion.egg-info/dependency_links.txt
+[2.503s] writing entry points to ../../build/servo_motion/servo_motion.egg-info/entry_points.txt
+[2.503s] writing requirements to ../../build/servo_motion/servo_motion.egg-info/requires.txt
+[2.503s] writing top-level names to ../../build/servo_motion/servo_motion.egg-info/top_level.txt
+[2.503s] writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+[2.542s] reading manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+[2.543s] writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+[2.543s] running build
+[2.543s] running build_py
+[2.544s] creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build
+[2.544s] creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib
+[2.544s] creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+[2.544s] copying servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+[2.544s] copying servo_motion/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+[2.544s] copying servo_motion/homing_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+[2.544s] copying servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+[2.544s] running install
+[2.551s] running install_lib
+[2.571s] creating /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+[2.571s] copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+[2.571s] copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+[2.571s] copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/homing_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+[2.571s] copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+[2.572s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/teleop_jog_node.py to teleop_jog_node.cpython-312.pyc
+[2.576s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/__init__.py to __init__.cpython-312.pyc
+[2.576s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/homing_node.py to homing_node.cpython-312.pyc
+[2.580s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/motion_controller_node.py to motion_controller_node.cpython-312.pyc
+[2.586s] running install_data
+[2.586s] creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index
+[2.587s] creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index
+[2.587s] creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index/packages
+[2.587s] copying resource/servo_motion -> /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index/packages
+[2.587s] copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion
+[2.587s] running install_egg_info
+[2.607s] Copying ../../build/servo_motion/servo_motion.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info
+[2.608s] running install_scripts
+[2.741s] Installing homing_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[2.741s] Installing motion_controller_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[2.741s] Installing teleop_jog_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[2.742s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log'
+[2.783s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_motion' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data

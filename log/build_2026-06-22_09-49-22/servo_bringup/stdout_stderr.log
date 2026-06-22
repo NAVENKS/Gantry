@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/servo_bringup/servo_bringup.egg-info
+writing ../../build/servo_bringup/servo_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/servo_bringup/servo_bringup.egg-info/dependency_links.txt
+writing requirements to ../../build/servo_bringup/servo_bringup.egg-info/requires.txt
+writing top-level names to ../../build/servo_bringup/servo_bringup.egg-info/top_level.txt
+writing manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+reading manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/servo_bringup/servo_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build
+creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib
+creating /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup
+copying servo_bringup/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup
+running install
+running install_lib
+creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup
+copying /home/sabareesan-k-c/servo_ws/build/servo_bringup/build/lib/servo_bringup/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index/packages
+copying resource/servo_bringup -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup
+creating /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/launch
+copying launch/servo_system.launch.py -> /home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/launch
+running install_egg_info
+Copying ../../build/servo_bringup/servo_bringup.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages/servo_bringup-1.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log'

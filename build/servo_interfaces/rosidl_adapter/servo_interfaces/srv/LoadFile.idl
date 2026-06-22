@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from servo_interfaces/srv/LoadFile.srv
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module srv {
+    struct LoadFile_Request {
+      string file_path;
+    };
+    struct LoadFile_Response {
+      boolean success;
+
+      string error_message;
+
+      string program_json;
+    };
+  };
+};

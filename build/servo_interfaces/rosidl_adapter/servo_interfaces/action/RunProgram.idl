@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from servo_interfaces/action/RunProgram.action
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module action {
+    struct RunProgram_Goal {
+      string program_json;
+
+      string points_json;
+    };
+    struct RunProgram_Result {
+      boolean success;
+
+      int32 lines_executed;
+
+      string abort_reason;
+    };
+    struct RunProgram_Feedback {
+      int32 current_line;
+
+      string current_command;
+
+      double pos_x;
+
+      double pos_y;
+
+      double pos_z;
+
+      int32 loop_depth;
+
+      int32 loop_iteration;
+    };
+  };
+};

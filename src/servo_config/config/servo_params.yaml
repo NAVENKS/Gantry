@@ -1,0 +1,82 @@
+# servo_config/config/servo_params.yaml
+# Hardware constants for SERVO Gantry Robot (SD700 + EtherCAT)
+# Edit this file to match your physical hardware.
+
+config_server_node:
+  ros__parameters:
+    # ── Network ─────────────────────────────────────────────────────
+    adapter:    "enp7s0"          # Linux EtherCAT adapter (run: ip link show)
+    cycle_ns:   1000000           # 1 ms EtherCAT cycle
+    num_slaves: 3                 # 1=X only, 2=XY, 3=XYZ
+
+    # ── Mechanical (SD700 17-bit encoder, 94.5mm pitch) ──────────
+    counts_per_rev_x: 131072
+    mm_per_rev_x:     94.5
+    counts_per_rev_y: 131072
+    mm_per_rev_y:     94.5
+    counts_per_rev_z: 131072
+    mm_per_rev_z:     94.5
+
+    # ── Motion profile ─────────────────────────────────────────────
+    profile_velocity:     1000000  # counts/s
+    profile_acceleration: 100000   # counts/s²
+    profile_deceleration: 100000   # counts/s²
+
+    # ── Stop detection ─────────────────────────────────────────────
+    vel_zero_threshold:   300      # counts/s — below this = "stopped"
+    vel_zero_confirm_ms:  5        # consecutive cycles to confirm stop
+    dwell_between_moves_s: 0.01   # pause between moves (seconds)
+
+    # ── Home offsets (raw encoder counts at machine zero) ──────────
+    home_offset_x: 1084206
+    home_offset_y: 40212587
+    home_offset_z: 153396
+
+ethercat_node:
+  ros__parameters:
+    adapter:              "enp7s0"
+    cycle_ns:             1000000
+    num_slaves:           3
+    profile_velocity:     1000000
+    profile_acceleration: 100000
+    profile_deceleration: 100000
+
+motion_controller_node:
+  ros__parameters:
+    counts_per_mm_x:       1387.005291    # = 131072 / 94.5
+    counts_per_mm_y:       1387.005291
+    counts_per_mm_z:       1387.005291
+    home_offset_x:         1084206
+    home_offset_y:         40212587
+    home_offset_z:         153396
+    vel_zero_threshold:    300
+    vel_zero_confirm_ms:   5
+    dwell_between_moves_s: 0.01
+    num_axes:              3
+
+homing_node:
+  ros__parameters:
+    counts_per_mm_x:       1387.005291
+    counts_per_mm_y:       1387.005291
+    counts_per_mm_z:       1387.005291
+    home_offset_x:         1084206
+    home_offset_y:         40212587
+    home_offset_z:         153396
+    # CiA 402 Homing Method per axis
+    # -1  = software: current position as home (no switch needed)
+    #  1  = neg limit switch + index pulse
+    #  2  = pos limit switch + index pulse
+    # 17  = neg limit switch only
+    # 18  = pos limit switch only
+    # 23  = home switch (positive direction) — most common for SD700
+    # 33  = next index pulse negative
+    # 34  = next index pulse positive
+    # 35  = drive-native current-pos-as-home
+    homing_method_x:        -1       # -1 = software homing (change to 23 for hardware)
+    homing_method_y:        -1
+    homing_method_z:        -1
+    homing_speed_mm_s:       5.0     # search speed (mm/s)
+    homing_speed_zero_mm_s:  1.0     # zero-search speed (mm/s)
+    homing_accel:            50000   # counts/s²
+    homing_timeout_s:        60.0    # max time per axis
+    num_axes:                3

@@ -1,0 +1,23 @@
+[2.719s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_motion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data
+[3.187s] running egg_info
+[3.212s] writing ../../build/servo_motion/servo_motion.egg-info/PKG-INFO
+[3.213s] writing dependency_links to ../../build/servo_motion/servo_motion.egg-info/dependency_links.txt
+[3.213s] writing entry points to ../../build/servo_motion/servo_motion.egg-info/entry_points.txt
+[3.213s] writing requirements to ../../build/servo_motion/servo_motion.egg-info/requires.txt
+[3.214s] writing top-level names to ../../build/servo_motion/servo_motion.egg-info/top_level.txt
+[3.267s] reading manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+[3.268s] writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+[3.268s] running build
+[3.269s] running build_py
+[3.269s] running install
+[3.279s] running install_lib
+[3.306s] running install_data
+[3.306s] running install_egg_info
+[3.338s] removing '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info' (and everything under it)
+[3.338s] Copying ../../build/servo_motion/servo_motion.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info
+[3.339s] running install_scripts
+[3.547s] Installing homing_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[3.547s] Installing motion_controller_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[3.548s] Installing teleop_jog_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+[3.548s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log'
+[3.598s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_motion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data

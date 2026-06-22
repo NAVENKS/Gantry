@@ -1,0 +1,21 @@
+[1.949s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_config build --build-base /home/sabareesan-k-c/servo_ws/build/servo_config/build install --record /home/sabareesan-k-c/servo_ws/build/servo_config/install.log --single-version-externally-managed install_data
+[2.239s] running egg_info
+[2.258s] writing ../../build/servo_config/servo_config.egg-info/PKG-INFO
+[2.259s] writing dependency_links to ../../build/servo_config/servo_config.egg-info/dependency_links.txt
+[2.259s] writing entry points to ../../build/servo_config/servo_config.egg-info/entry_points.txt
+[2.259s] writing requirements to ../../build/servo_config/servo_config.egg-info/requires.txt
+[2.259s] writing top-level names to ../../build/servo_config/servo_config.egg-info/top_level.txt
+[2.298s] reading manifest file '../../build/servo_config/servo_config.egg-info/SOURCES.txt'
+[2.299s] writing manifest file '../../build/servo_config/servo_config.egg-info/SOURCES.txt'
+[2.299s] running build
+[2.300s] running build_py
+[2.300s] running install
+[2.307s] running install_lib
+[2.328s] running install_data
+[2.328s] running install_egg_info
+[2.349s] removing '/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages/servo_config-1.0.0-py3.12.egg-info' (and everything under it)
+[2.349s] Copying ../../build/servo_config/servo_config.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages/servo_config-1.0.0-py3.12.egg-info
+[2.350s] running install_scripts
+[2.486s] Installing config_server_node script to /home/sabareesan-k-c/servo_ws/install/servo_config/lib/servo_config
+[2.486s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_config/install.log'
+[2.542s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_config build --build-base /home/sabareesan-k-c/servo_ws/build/servo_config/build install --record /home/sabareesan-k-c/servo_ws/build/servo_config/install.log --single-version-externally-managed install_data

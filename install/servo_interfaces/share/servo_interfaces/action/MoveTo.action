@@ -1,0 +1,17 @@
+float64 target_x
+float64 target_y
+float64 target_z
+float64 feed_mm_s
+string  label
+---
+bool    success
+float64 final_x
+float64 final_y
+float64 final_z
+float64 error_x
+float64 error_y
+float64 error_z
+---
+float64 current_x
+float64 current_y
+float64 current_z

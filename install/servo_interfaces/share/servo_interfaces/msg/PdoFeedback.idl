@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from servo_interfaces/msg/PdoFeedback.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module servo_interfaces {
+  module msg {
+    struct PdoFeedback {
+      builtin_interfaces::msg::Time stamp;
+
+      uint16 sw_x;
+
+      int32 pos_x;
+
+      int32 vel_x;
+
+      uint16 sw_y;
+
+      int32 pos_y;
+
+      int32 vel_y;
+
+      uint16 sw_z;
+
+      int32 pos_z;
+
+      int32 vel_z;
+    };
+  };
+};

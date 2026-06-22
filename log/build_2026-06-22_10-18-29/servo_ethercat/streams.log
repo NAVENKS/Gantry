@@ -1,0 +1,21 @@
+[2.737s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data
+[3.207s] running egg_info
+[3.233s] writing ../../build/servo_ethercat/servo_ethercat.egg-info/PKG-INFO
+[3.233s] writing dependency_links to ../../build/servo_ethercat/servo_ethercat.egg-info/dependency_links.txt
+[3.234s] writing entry points to ../../build/servo_ethercat/servo_ethercat.egg-info/entry_points.txt
+[3.234s] writing requirements to ../../build/servo_ethercat/servo_ethercat.egg-info/requires.txt
+[3.234s] writing top-level names to ../../build/servo_ethercat/servo_ethercat.egg-info/top_level.txt
+[3.287s] reading manifest file '../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt'
+[3.289s] writing manifest file '../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt'
+[3.289s] running build
+[3.289s] running build_py
+[3.289s] running install
+[3.299s] running install_lib
+[3.326s] running install_data
+[3.326s] running install_egg_info
+[3.359s] removing '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat-1.0.0-py3.12.egg-info' (and everything under it)
+[3.359s] Copying ../../build/servo_ethercat/servo_ethercat.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages/servo_ethercat-1.0.0-py3.12.egg-info
+[3.360s] running install_scripts
+[3.567s] Installing ethercat_node script to /home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/servo_ethercat
+[3.568s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log'
+[3.626s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data

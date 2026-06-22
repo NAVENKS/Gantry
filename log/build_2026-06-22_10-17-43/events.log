@@ -1,0 +1,65 @@
+[0.000000] (-) TimerEvent: {}
+[0.000619] (-) JobUnselected: {'identifier': 'servo_bringup'}
+[0.001342] (-) JobUnselected: {'identifier': 'servo_config'}
+[0.001467] (-) JobUnselected: {'identifier': 'servo_diagnostics'}
+[0.001777] (-) JobUnselected: {'identifier': 'servo_ethercat'}
+[0.001876] (-) JobUnselected: {'identifier': 'servo_interfaces'}
+[0.002106] (-) JobUnselected: {'identifier': 'servo_program'}
+[0.002218] (servo_motion) JobQueued: {'identifier': 'servo_motion', 'dependencies': OrderedDict({'servo_interfaces': '/home/sabareesan-k-c/servo_ws/install/servo_interfaces'})}
+[0.002380] (servo_motion) JobStarted: {'identifier': 'servo_motion'}
+[0.099133] (-) TimerEvent: {}
+[0.199671] (-) TimerEvent: {}
+[0.300193] (-) TimerEvent: {}
+[0.400773] (-) TimerEvent: {}
+[0.501291] (-) TimerEvent: {}
+[0.601785] (-) TimerEvent: {}
+[0.702301] (-) TimerEvent: {}
+[0.802742] (-) TimerEvent: {}
+[0.903164] (-) TimerEvent: {}
+[1.003686] (-) TimerEvent: {}
+[1.104121] (-) TimerEvent: {}
+[1.204546] (-) TimerEvent: {}
+[1.304981] (-) TimerEvent: {}
+[1.405553] (-) TimerEvent: {}
+[1.506010] (-) TimerEvent: {}
+[1.538840] (servo_motion) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/servo_motion', 'build', '--build-base', '/home/sabareesan-k-c/servo_ws/build/servo_motion/build', 'install', '--record', '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sabareesan-k-c/servo_ws/src/servo_motion', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/sabareesan-k-c', 'USER': 'sabareesan-k-c', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/antigravity/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib', 'HOME': '/home/sabareesan-k-c', 'CHROME_DESKTOP': 'antigravity.desktop', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-f8e655b4-1.10-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '2383', 'SYSTEMD_EXEC_PID': '2753', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '6392', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/sabareesan-k-c/servo_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sabareesan-k-c', 'JOURNAL_STREAM': '9:30855', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sabareesan-k-c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/usr/share/antigravity/resources/app', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/sabareesan-k-c-LOQ-15IRX10:@/tmp/.ICE-unix/2710,unix/sabareesan-k-c-LOQ-15IRX10:/tmp/.ICE-unix/2710', 'INVOCATION_ID': 'd3f332aa92b5482facaf78204f93f62d', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': '', 'SBX_CHROME_API_RQ': '1', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/home/sabareesan-k-c/servo_ws/install/servo_interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'ANTIGRAVITY_TRAJECTORY_ID': '67bc8538-72ba-44b6-afa0-c44ffcfac91b', 'PWD': '/home/sabareesan-k-c/servo_ws/build/servo_motion', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/sabareesan-k-c/.config/Antigravity/CachedData/15487b3041e65228cae24980a3f796c905ef582c', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/sabareesan-k-c/servo_ws/install/servo_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'VSCODE_PID': '6392'}, 'shell': False}
+[1.606210] (-) TimerEvent: {}
+[1.706636] (-) TimerEvent: {}
+[1.807039] (-) TimerEvent: {}
+[1.907436] (-) TimerEvent: {}
+[2.008000] (-) TimerEvent: {}
+[2.038493] (servo_motion) StdoutLine: {'line': b'running egg_info\n'}
+[2.074032] (servo_motion) StdoutLine: {'line': b'writing ../../build/servo_motion/servo_motion.egg-info/PKG-INFO\n'}
+[2.074638] (servo_motion) StdoutLine: {'line': b'writing dependency_links to ../../build/servo_motion/servo_motion.egg-info/dependency_links.txt\n'}
+[2.075072] (servo_motion) StdoutLine: {'line': b'writing entry points to ../../build/servo_motion/servo_motion.egg-info/entry_points.txt\n'}
+[2.075574] (servo_motion) StdoutLine: {'line': b'writing requirements to ../../build/servo_motion/servo_motion.egg-info/requires.txt\n'}
+[2.075825] (servo_motion) StdoutLine: {'line': b'writing top-level names to ../../build/servo_motion/servo_motion.egg-info/top_level.txt\n'}
+[2.108128] (-) TimerEvent: {}
+[2.146374] (servo_motion) StdoutLine: {'line': b"reading manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'\n"}
+[2.147945] (servo_motion) StdoutLine: {'line': b"writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'\n"}
+[2.148522] (servo_motion) StdoutLine: {'line': b'running build\n'}
+[2.148790] (servo_motion) StdoutLine: {'line': b'running build_py\n'}
+[2.149024] (servo_motion) StdoutLine: {'line': b'copying servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion\n'}
+[2.149416] (servo_motion) StdoutLine: {'line': b'copying servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion\n'}
+[2.149747] (servo_motion) StdoutLine: {'line': b'running install\n'}
+[2.163473] (servo_motion) StdoutLine: {'line': b'running install_lib\n'}
+[2.198942] (servo_motion) StdoutLine: {'line': b'copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion\n'}
+[2.199434] (servo_motion) StdoutLine: {'line': b'copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion\n'}
+[2.200522] (servo_motion) StdoutLine: {'line': b'byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/teleop_jog_node.py to teleop_jog_node.cpython-312.pyc\n'}
+[2.208248] (servo_motion) StdoutLine: {'line': b'byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/motion_controller_node.py to motion_controller_node.cpython-312.pyc\n'}
+[2.208656] (-) TimerEvent: {}
+[2.220412] (servo_motion) StdoutLine: {'line': b'running install_data\n'}
+[2.221025] (servo_motion) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.259168] (servo_motion) StdoutLine: {'line': b"removing '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.259649] (servo_motion) StdoutLine: {'line': b'Copying ../../build/servo_motion/servo_motion.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info\n'}
+[2.260787] (servo_motion) StdoutLine: {'line': b'running install_scripts\n'}
+[2.308892] (-) TimerEvent: {}
+[2.409354] (-) TimerEvent: {}
+[2.501203] (servo_motion) StdoutLine: {'line': b'Installing homing_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion\n'}
+[2.501884] (servo_motion) StdoutLine: {'line': b'Installing motion_controller_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion\n'}
+[2.502379] (servo_motion) StdoutLine: {'line': b'Installing teleop_jog_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion\n'}
+[2.502901] (servo_motion) StdoutLine: {'line': b"writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log'\n"}
+[2.509516] (-) TimerEvent: {}
+[2.553468] (servo_motion) CommandEnded: {'returncode': 0}
+[2.574632] (servo_motion) JobEnded: {'identifier': 'servo_motion', 'rc': 0}
+[2.575780] (-) EventReactorShutdown: {}

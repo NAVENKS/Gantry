@@ -1,0 +1,4 @@
+[console_scripts]
+homing_node = servo_motion.homing_node:main
+motion_controller_node = servo_motion.motion_controller_node:main
+teleop_jog_node = servo_motion.teleop_jog_node:main

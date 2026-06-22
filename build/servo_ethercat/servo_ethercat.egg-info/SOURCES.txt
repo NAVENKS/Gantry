@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../build/servo_ethercat/servo_ethercat.egg-info/PKG-INFO
+../../build/servo_ethercat/servo_ethercat.egg-info/SOURCES.txt
+../../build/servo_ethercat/servo_ethercat.egg-info/dependency_links.txt
+../../build/servo_ethercat/servo_ethercat.egg-info/entry_points.txt
+../../build/servo_ethercat/servo_ethercat.egg-info/requires.txt
+../../build/servo_ethercat/servo_ethercat.egg-info/top_level.txt
+../../build/servo_ethercat/servo_ethercat.egg-info/zip-safe
+resource/servo_ethercat
+servo_ethercat/__init__.py
+servo_ethercat/ethercat_node.py

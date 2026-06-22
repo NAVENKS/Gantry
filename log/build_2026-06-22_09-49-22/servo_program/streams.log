@@ -1,0 +1,41 @@
+[2.187s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_program': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_program/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_program build --build-base /home/sabareesan-k-c/servo_ws/build/servo_program/build install --record /home/sabareesan-k-c/servo_ws/build/servo_program/install.log --single-version-externally-managed install_data
+[2.470s] running egg_info
+[2.471s] creating ../../build/servo_program/servo_program.egg-info
+[2.489s] writing ../../build/servo_program/servo_program.egg-info/PKG-INFO
+[2.490s] writing dependency_links to ../../build/servo_program/servo_program.egg-info/dependency_links.txt
+[2.490s] writing entry points to ../../build/servo_program/servo_program.egg-info/entry_points.txt
+[2.490s] writing requirements to ../../build/servo_program/servo_program.egg-info/requires.txt
+[2.490s] writing top-level names to ../../build/servo_program/servo_program.egg-info/top_level.txt
+[2.490s] writing manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+[2.528s] reading manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+[2.529s] writing manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+[2.529s] running build
+[2.530s] running build_py
+[2.530s] creating /home/sabareesan-k-c/servo_ws/build/servo_program/build
+[2.530s] creating /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib
+[2.530s] creating /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+[2.530s] copying servo_program/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+[2.530s] copying servo_program/program_executor_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+[2.530s] copying servo_program/ngc_parser_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+[2.530s] running install
+[2.538s] running install_lib
+[2.557s] creating /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+[2.557s] copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+[2.557s] copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/program_executor_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+[2.557s] copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/ngc_parser_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+[2.558s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/__init__.py to __init__.cpython-312.pyc
+[2.558s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/program_executor_node.py to program_executor_node.cpython-312.pyc
+[2.562s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/ngc_parser_node.py to ngc_parser_node.cpython-312.pyc
+[2.564s] running install_data
+[2.564s] creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index
+[2.564s] creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index
+[2.564s] creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index/packages
+[2.565s] copying resource/servo_program -> /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index/packages
+[2.565s] copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program
+[2.565s] running install_egg_info
+[2.586s] Copying ../../build/servo_program/servo_program.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program-1.0.0-py3.12.egg-info
+[2.586s] running install_scripts
+[2.718s] Installing ngc_parser_node script to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/servo_program
+[2.718s] Installing program_executor_node script to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/servo_program
+[2.718s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_program/install.log'
+[2.756s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_program' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_program/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_program build --build-base /home/sabareesan-k-c/servo_ws/build/servo_program/build install --record /home/sabareesan-k-c/servo_ws/build/servo_program/install.log --single-version-externally-managed install_data

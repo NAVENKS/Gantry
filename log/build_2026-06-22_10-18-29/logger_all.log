@@ -1,0 +1,457 @@
+[0.144s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.144s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7bb2339a8b00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7bb2339a8680>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7bb2339a8680>>, mixin_verb=('build',))
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.196s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sabareesan-k-c/servo_ws'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_bringup) by extension 'ros'
+[0.239s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_bringup' with type 'ros.ament_python' and name 'servo_bringup'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_config) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_config' with type 'ros.ament_python' and name 'servo_config'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_diagnostics) by extension 'ros'
+[0.242s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_diagnostics' with type 'ros.ament_python' and name 'servo_diagnostics'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_ethercat) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_ethercat' with type 'ros.ament_python' and name 'servo_ethercat'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_interfaces) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_interfaces' with type 'ros.ament_cmake' and name 'servo_interfaces'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_motion) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_motion' with type 'ros.ament_python' and name 'servo_motion'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/servo_program) by extension 'ros'
+[0.247s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servo_program' with type 'ros.ament_python' and name 'servo_program'
+[0.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.278s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/sabareesan-k-c/servo_ws/install
+[0.279s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.328s] DEBUG:colcon.colcon_core.verb:Building package 'servo_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_interfaces', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_target' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.328s] Level 5:colcon.colcon_core.verb:set package 'servo_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.328s] DEBUG:colcon.colcon_core.verb:Building package 'servo_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_config', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_config', 'symlink_install': False, 'test_result_base': None}
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_target' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_clean_cache' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_clean_first' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'cmake_force_configure' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'ament_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'catkin_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_diagnostics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.329s] DEBUG:colcon.colcon_core.verb:Building package 'servo_diagnostics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_diagnostics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics', 'symlink_install': False, 'test_result_base': None}
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_target' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_clean_cache' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_clean_first' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'cmake_force_configure' from command line to 'False'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'ament_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'catkin_cmake_args' from command line to 'None'
+[0.329s] Level 5:colcon.colcon_core.verb:set package 'servo_ethercat' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.329s] DEBUG:colcon.colcon_core.verb:Building package 'servo_ethercat' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_ethercat', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_ethercat', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_ethercat', 'symlink_install': False, 'test_result_base': None}
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_target' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_clean_first' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'cmake_force_configure' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'ament_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_motion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.330s] DEBUG:colcon.colcon_core.verb:Building package 'servo_motion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_motion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_motion', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_motion', 'symlink_install': False, 'test_result_base': None}
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_target' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_clean_cache' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_clean_first' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'cmake_force_configure' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'ament_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'catkin_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_program' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.330s] DEBUG:colcon.colcon_core.verb:Building package 'servo_program' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_program', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_program', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_program', 'symlink_install': False, 'test_result_base': None}
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_target' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.330s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.331s] Level 5:colcon.colcon_core.verb:set package 'servo_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.331s] DEBUG:colcon.colcon_core.verb:Building package 'servo_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sabareesan-k-c/servo_ws/build/servo_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sabareesan-k-c/servo_ws/install/servo_bringup', 'merge_install': False, 'path': '/home/sabareesan-k-c/servo_ws/src/servo_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.331s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.332s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.332s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_interfaces' with build type 'ament_cmake'
+[0.332s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sabareesan-k-c/servo_ws/src/servo_interfaces'
+[0.334s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.335s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.335s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/build/servo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sabareesan-k-c/servo_ws/build/servo_interfaces -- -j24 -l24
+[1.010s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/build/servo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sabareesan-k-c/servo_ws/build/servo_interfaces -- -j24 -l24
+[1.027s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/build/servo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sabareesan-k-c/servo_ws/build/servo_interfaces
+[1.168s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_interfaces)
+[1.168s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/build/servo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sabareesan-k-c/servo_ws/build/servo_interfaces
+[1.173s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces' for CMake module files
+[1.175s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces' for CMake config files
+[1.177s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'cmake_prefix_path')
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.ps1'
+[1.179s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.dsv'
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.sh'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib'
+[1.182s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'ld_library_path_lib')
+[1.182s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.ps1'
+[1.183s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.dsv'
+[1.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.sh'
+[1.184s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/bin'
+[1.185s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/pkgconfig/servo_interfaces.pc'
+[1.185s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages'
+[1.185s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'pythonpath')
+[1.185s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.ps1'
+[1.186s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.dsv'
+[1.187s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.sh'
+[1.188s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/bin'
+[1.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.ps1'
+[1.191s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.dsv'
+[1.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.sh'
+[1.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.bash'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.zsh'
+[1.195s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/colcon-core/packages/servo_interfaces)
+[1.196s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_interfaces)
+[1.197s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces' for CMake module files
+[1.198s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces' for CMake config files
+[1.199s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'cmake_prefix_path')
+[1.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.ps1'
+[1.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.dsv'
+[1.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/cmake_prefix_path.sh'
+[1.201s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib'
+[1.201s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'ld_library_path_lib')
+[1.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.ps1'
+[1.202s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.dsv'
+[1.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/ld_library_path_lib.sh'
+[1.203s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/bin'
+[1.203s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/pkgconfig/servo_interfaces.pc'
+[1.204s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages'
+[1.204s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_interfaces', 'pythonpath')
+[1.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.ps1'
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.dsv'
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/hook/pythonpath.sh'
+[1.207s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/bin'
+[1.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.ps1'
+[1.208s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.dsv'
+[1.209s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.sh'
+[1.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.bash'
+[1.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/servo_interfaces/package.zsh'
+[1.211s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_interfaces/share/colcon-core/packages/servo_interfaces)
+[1.212s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_config' with build type 'ament_python'
+[1.212s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_config', 'ament_prefix_path')
+[1.212s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/ament_prefix_path.ps1'
+[1.213s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/ament_prefix_path.dsv'
+[1.214s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/ament_prefix_path.sh'
+[1.215s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.215s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.221s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics' with build type 'ament_python'
+[1.221s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_diagnostics', 'ament_prefix_path')
+[1.222s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/ament_prefix_path.ps1'
+[1.223s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/ament_prefix_path.dsv'
+[1.223s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/ament_prefix_path.sh'
+[1.224s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.224s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.230s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat' with build type 'ament_python'
+[1.230s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_ethercat', 'ament_prefix_path')
+[1.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/ament_prefix_path.ps1'
+[1.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/ament_prefix_path.dsv'
+[1.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/ament_prefix_path.sh'
+[1.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.242s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_motion' with build type 'ament_python'
+[1.242s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_motion', 'ament_prefix_path')
+[1.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/ament_prefix_path.ps1'
+[1.244s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/ament_prefix_path.dsv'
+[1.244s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/ament_prefix_path.sh'
+[1.245s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.245s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.251s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_program' with build type 'ament_python'
+[1.251s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_program', 'ament_prefix_path')
+[1.252s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/ament_prefix_path.ps1'
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/ament_prefix_path.dsv'
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/ament_prefix_path.sh'
+[1.254s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.588s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_config'
+[1.588s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.588s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.000s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics'
+[2.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.001s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.383s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat'
+[2.384s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.384s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.658s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_motion'
+[2.659s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.659s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.978s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_program'
+[2.978s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.978s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_diagnostics build --build-base /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build install --record /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/install.log --single-version-externally-managed install_data
+[3.961s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_motion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data
+[3.968s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data
+[3.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_program': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_program/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_program build --build-base /home/sabareesan-k-c/servo_ws/build/servo_program/build install --record /home/sabareesan-k-c/servo_ws/build/servo_program/install.log --single-version-externally-managed install_data
+[3.980s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_config build --build-base /home/sabareesan-k-c/servo_ws/build/servo_config/build install --record /home/sabareesan-k-c/servo_ws/build/servo_config/install.log --single-version-externally-managed install_data
+[4.839s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion' for CMake module files
+[4.840s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_motion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_motion build --build-base /home/sabareesan-k-c/servo_ws/build/servo_motion/build install --record /home/sabareesan-k-c/servo_ws/build/servo_motion/install.log --single-version-externally-managed install_data
+[4.841s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion' for CMake config files
+[4.842s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib'
+[4.842s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion/bin'
+[4.842s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/pkgconfig/servo_motion.pc'
+[4.842s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages'
+[4.843s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_motion', 'pythonpath')
+[4.843s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/pythonpath.ps1'
+[4.845s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/pythonpath.dsv'
+[4.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/hook/pythonpath.sh'
+[4.847s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_motion/bin'
+[4.847s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_motion)
+[4.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/package.ps1'
+[4.849s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/package.dsv'
+[4.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/package.sh'
+[4.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/package.bash'
+[4.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion/package.zsh'
+[4.851s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_motion/share/colcon-core/packages/servo_motion)
+[4.855s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat' for CMake module files
+[4.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_ethercat' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_ethercat/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_ethercat build --build-base /home/sabareesan-k-c/servo_ws/build/servo_ethercat/build install --record /home/sabareesan-k-c/servo_ws/build/servo_ethercat/install.log --single-version-externally-managed install_data
+[4.857s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat' for CMake config files
+[4.859s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib'
+[4.859s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/bin'
+[4.859s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/pkgconfig/servo_ethercat.pc'
+[4.860s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages'
+[4.860s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_ethercat', 'pythonpath')
+[4.861s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/pythonpath.ps1'
+[4.862s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/pythonpath.dsv'
+[4.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/hook/pythonpath.sh'
+[4.865s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/bin'
+[4.865s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_ethercat)
+[4.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/package.ps1'
+[4.867s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/package.dsv'
+[4.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/package.sh'
+[4.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/package.bash'
+[4.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/servo_ethercat/package.zsh'
+[4.870s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_ethercat/share/colcon-core/packages/servo_ethercat)
+[4.871s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics' for CMake module files
+[4.873s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics' for CMake config files
+[4.874s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_diagnostics build --build-base /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build install --record /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/install.log --single-version-externally-managed install_data
+[4.875s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib'
+[4.875s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/bin'
+[4.875s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/pkgconfig/servo_diagnostics.pc'
+[4.876s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages'
+[4.876s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_diagnostics', 'pythonpath')
+[4.876s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/pythonpath.ps1'
+[4.877s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/pythonpath.dsv'
+[4.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/hook/pythonpath.sh'
+[4.880s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/bin'
+[4.880s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_diagnostics)
+[4.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/package.ps1'
+[4.881s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/package.dsv'
+[4.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/package.sh'
+[4.883s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/package.bash'
+[4.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics/package.zsh'
+[4.884s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/colcon-core/packages/servo_diagnostics)
+[4.887s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config' for CMake module files
+[4.888s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config' for CMake config files
+[4.889s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_config build --build-base /home/sabareesan-k-c/servo_ws/build/servo_config/build install --record /home/sabareesan-k-c/servo_ws/build/servo_config/install.log --single-version-externally-managed install_data
+[4.891s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config/lib'
+[4.891s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config/bin'
+[4.891s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config/lib/pkgconfig/servo_config.pc'
+[4.891s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages'
+[4.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_config', 'pythonpath')
+[4.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/pythonpath.ps1'
+[4.893s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/pythonpath.dsv'
+[4.894s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/hook/pythonpath.sh'
+[4.895s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_config/bin'
+[4.895s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_config)
+[4.896s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/package.ps1'
+[4.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/package.dsv'
+[4.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/package.sh'
+[4.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/package.bash'
+[4.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_config/share/servo_config/package.zsh'
+[4.900s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_config/share/colcon-core/packages/servo_config)
+[4.902s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program' for CMake module files
+[4.904s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_program' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_program/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_program build --build-base /home/sabareesan-k-c/servo_ws/build/servo_program/build install --record /home/sabareesan-k-c/servo_ws/build/servo_program/install.log --single-version-externally-managed install_data
+[4.904s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program' for CMake config files
+[4.905s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program/lib'
+[4.905s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program/bin'
+[4.905s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program/lib/pkgconfig/servo_program.pc'
+[4.906s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages'
+[4.906s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_program', 'pythonpath')
+[4.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/pythonpath.ps1'
+[4.907s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/pythonpath.dsv'
+[4.907s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/hook/pythonpath.sh'
+[4.909s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_program/bin'
+[4.909s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_program)
+[4.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/package.ps1'
+[4.910s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/package.dsv'
+[4.911s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/package.sh'
+[4.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/package.bash'
+[4.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program/package.zsh'
+[4.913s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_program/share/colcon-core/packages/servo_program)
+[4.913s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sabareesan-k-c/servo_ws/src/servo_bringup' with build type 'ament_python'
+[4.914s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_bringup', 'ament_prefix_path')
+[4.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/ament_prefix_path.ps1'
+[4.916s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/ament_prefix_path.dsv'
+[4.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/ament_prefix_path.sh'
+[4.918s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.918s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.321s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sabareesan-k-c/servo_ws/src/servo_bringup'
+[5.321s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.321s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.093s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_bringup': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_interfaces:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_bringup build --build-base /home/sabareesan-k-c/servo_ws/build/servo_bringup/build install --record /home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log --single-version-externally-managed install_data
+[6.761s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup' for CMake module files
+[6.762s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_bringup' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_program:/home/sabareesan-k-c/servo_ws/install/servo_motion:/home/sabareesan-k-c/servo_ws/install/servo_ethercat:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics:/home/sabareesan-k-c/servo_ws/install/servo_config:/home/sabareesan-k-c/servo_ws/install/servo_bringup:/home/sabareesan-k-c/servo_ws/install/servo_interfaces:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_ethercat/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_config/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_bringup build --build-base /home/sabareesan-k-c/servo_ws/build/servo_bringup/build install --record /home/sabareesan-k-c/servo_ws/build/servo_bringup/install.log --single-version-externally-managed install_data
+[6.763s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup' for CMake config files
+[6.764s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib'
+[6.764s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup/bin'
+[6.764s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/pkgconfig/servo_bringup.pc'
+[6.765s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup/lib/python3.12/site-packages'
+[6.765s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_bringup', 'pythonpath')
+[6.765s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/pythonpath.ps1'
+[6.766s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/pythonpath.dsv'
+[6.766s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/hook/pythonpath.sh'
+[6.768s] Level 1:colcon.colcon_core.environment:checking '/home/sabareesan-k-c/servo_ws/install/servo_bringup/bin'
+[6.768s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_bringup)
+[6.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/package.ps1'
+[6.769s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/package.dsv'
+[6.770s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/package.sh'
+[6.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/package.bash'
+[6.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/servo_bringup/package.zsh'
+[6.772s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sabareesan-k-c/servo_ws/install/servo_bringup/share/colcon-core/packages/servo_bringup)
+[6.772s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.773s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.773s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.774s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.783s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.783s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.783s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.800s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.801s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sabareesan-k-c/servo_ws/install/local_setup.ps1'
+[6.802s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sabareesan-k-c/servo_ws/install/_local_setup_util_ps1.py'
+[6.804s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sabareesan-k-c/servo_ws/install/setup.ps1'
+[6.805s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sabareesan-k-c/servo_ws/install/local_setup.sh'
+[6.806s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sabareesan-k-c/servo_ws/install/_local_setup_util_sh.py'
+[6.807s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sabareesan-k-c/servo_ws/install/setup.sh'
+[6.808s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sabareesan-k-c/servo_ws/install/local_setup.bash'
+[6.809s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sabareesan-k-c/servo_ws/install/setup.bash'
+[6.811s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sabareesan-k-c/servo_ws/install/local_setup.zsh'
+[6.812s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sabareesan-k-c/servo_ws/install/setup.zsh'

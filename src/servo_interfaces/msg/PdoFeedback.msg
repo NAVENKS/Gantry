@@ -1,0 +1,10 @@
+builtin_interfaces/Time stamp
+uint16 sw_x
+int32  pos_x
+int32  vel_x
+uint16 sw_y
+int32  pos_y
+int32  vel_y
+uint16 sw_z
+int32  pos_z
+int32  vel_z

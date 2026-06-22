@@ -1,0 +1,27 @@
+{
+  "package_name": "servo_interfaces",
+  "output_dir": "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_generator_type_description/servo_interfaces",
+  "idl_tuples": [
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:msg/PdoFeedback.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:msg/PdoCommand.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:msg/DriveStatus.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:msg/ProgramStatus.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:msg/AxisFeedback.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/SetMode.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/Jog.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/ParseProgram.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/LoadFile.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/ValidateProgram.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/GetConfig.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:srv/SetConfig.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:action/MoveTo.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:action/RunProgram.idl",
+    "/home/sabareesan-k-c/servo_ws/build/servo_interfaces/rosidl_adapter/servo_interfaces:action/HomeAxis.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "action_msgs:/opt/ros/jazzy/share/action_msgs",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs"
+  ]
+}

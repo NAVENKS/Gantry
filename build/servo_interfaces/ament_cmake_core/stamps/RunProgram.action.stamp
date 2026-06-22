@@ -1,0 +1,14 @@
+string program_json
+string points_json
+---
+bool   success
+int32  lines_executed
+string abort_reason
+---
+int32   current_line
+string  current_command
+float64 pos_x
+float64 pos_y
+float64 pos_z
+int32   loop_depth
+int32   loop_iteration

@@ -1,0 +1,37 @@
+[2.219s] Invoking command in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_diagnostics build --build-base /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build install --record /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/install.log --single-version-externally-managed install_data
+[2.508s] running egg_info
+[2.508s] creating ../../build/servo_diagnostics/servo_diagnostics.egg-info
+[2.527s] writing ../../build/servo_diagnostics/servo_diagnostics.egg-info/PKG-INFO
+[2.527s] writing dependency_links to ../../build/servo_diagnostics/servo_diagnostics.egg-info/dependency_links.txt
+[2.527s] writing entry points to ../../build/servo_diagnostics/servo_diagnostics.egg-info/entry_points.txt
+[2.528s] writing requirements to ../../build/servo_diagnostics/servo_diagnostics.egg-info/requires.txt
+[2.528s] writing top-level names to ../../build/servo_diagnostics/servo_diagnostics.egg-info/top_level.txt
+[2.528s] writing manifest file '../../build/servo_diagnostics/servo_diagnostics.egg-info/SOURCES.txt'
+[2.568s] reading manifest file '../../build/servo_diagnostics/servo_diagnostics.egg-info/SOURCES.txt'
+[2.569s] writing manifest file '../../build/servo_diagnostics/servo_diagnostics.egg-info/SOURCES.txt'
+[2.569s] running build
+[2.569s] running build_py
+[2.569s] creating /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build
+[2.570s] creating /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib
+[2.570s] creating /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib/servo_diagnostics
+[2.570s] copying servo_diagnostics/diagnostic_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib/servo_diagnostics
+[2.570s] copying servo_diagnostics/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib/servo_diagnostics
+[2.570s] running install
+[2.577s] running install_lib
+[2.597s] creating /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics
+[2.597s] copying /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib/servo_diagnostics/diagnostic_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics
+[2.597s] copying /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build/lib/servo_diagnostics/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics
+[2.598s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics/diagnostic_node.py to diagnostic_node.cpython-312.pyc
+[2.600s] byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics/__init__.py to __init__.cpython-312.pyc
+[2.600s] running install_data
+[2.600s] creating /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/ament_index
+[2.600s] creating /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/ament_index/resource_index
+[2.600s] creating /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/ament_index/resource_index/packages
+[2.601s] copying resource/servo_diagnostics -> /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/ament_index/resource_index/packages
+[2.601s] copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/share/servo_diagnostics
+[2.601s] running install_egg_info
+[2.623s] Copying ../../build/servo_diagnostics/servo_diagnostics.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages/servo_diagnostics-1.0.0-py3.12.egg-info
+[2.623s] running install_scripts
+[2.762s] Installing diagnostic_node script to /home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/servo_diagnostics
+[2.762s] writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_diagnostics/install.log'
+[2.805s] Invoked command in '/home/sabareesan-k-c/servo_ws/src/servo_diagnostics' returned '0': AMENT_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sabareesan-k-c/servo_ws/build/servo_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sabareesan-k-c/servo_ws/install/servo_diagnostics/lib/python3.12/site-packages:/home/sabareesan-k-c/servo_ws/install/servo_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servo_diagnostics build --build-base /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/build install --record /home/sabareesan-k-c/servo_ws/build/servo_diagnostics/install.log --single-version-externally-managed install_data

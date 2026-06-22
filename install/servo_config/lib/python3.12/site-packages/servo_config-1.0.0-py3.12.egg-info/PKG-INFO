@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: servo-config
+Version: 1.0.0
+Summary: Parameter server for SERVO gantry hardware constants
+Maintainer: servo_dev
+Maintainer-email: servo@local
+License: MIT

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>servo_config</name>
+  <version>1.0.0</version>
+  <description>Parameter server node for SERVO gantry hardware constants</description>
+  <maintainer email="servo.dev@gmail.com">servo_dev</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>servo_interfaces</depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

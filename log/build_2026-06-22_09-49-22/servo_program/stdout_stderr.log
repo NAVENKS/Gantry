@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/servo_program/servo_program.egg-info
+writing ../../build/servo_program/servo_program.egg-info/PKG-INFO
+writing dependency_links to ../../build/servo_program/servo_program.egg-info/dependency_links.txt
+writing entry points to ../../build/servo_program/servo_program.egg-info/entry_points.txt
+writing requirements to ../../build/servo_program/servo_program.egg-info/requires.txt
+writing top-level names to ../../build/servo_program/servo_program.egg-info/top_level.txt
+writing manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+reading manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+writing manifest file '../../build/servo_program/servo_program.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sabareesan-k-c/servo_ws/build/servo_program/build
+creating /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib
+creating /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+copying servo_program/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+copying servo_program/program_executor_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+copying servo_program/ngc_parser_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program
+running install
+running install_lib
+creating /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/program_executor_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+copying /home/sabareesan-k-c/servo_ws/build/servo_program/build/lib/servo_program/ngc_parser_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/program_executor_node.py to program_executor_node.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program/ngc_parser_node.py to ngc_parser_node.cpython-312.pyc
+running install_data
+creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index/packages
+copying resource/servo_program -> /home/sabareesan-k-c/servo_ws/install/servo_program/share/ament_index/resource_index/packages
+copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_program/share/servo_program
+running install_egg_info
+Copying ../../build/servo_program/servo_program.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/python3.12/site-packages/servo_program-1.0.0-py3.12.egg-info
+running install_scripts
+Installing ngc_parser_node script to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/servo_program
+Installing program_executor_node script to /home/sabareesan-k-c/servo_ws/install/servo_program/lib/servo_program
+writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_program/install.log'

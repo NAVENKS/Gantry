@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/servo_motion/servo_motion.egg-info
+writing ../../build/servo_motion/servo_motion.egg-info/PKG-INFO
+writing dependency_links to ../../build/servo_motion/servo_motion.egg-info/dependency_links.txt
+writing entry points to ../../build/servo_motion/servo_motion.egg-info/entry_points.txt
+writing requirements to ../../build/servo_motion/servo_motion.egg-info/requires.txt
+writing top-level names to ../../build/servo_motion/servo_motion.egg-info/top_level.txt
+writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+reading manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build
+creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib
+creating /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+copying servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+copying servo_motion/__init__.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+copying servo_motion/homing_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+copying servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+running install
+running install_lib
+creating /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/__init__.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/homing_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/teleop_jog_node.py to teleop_jog_node.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/homing_node.py to homing_node.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/motion_controller_node.py to motion_controller_node.cpython-312.pyc
+running install_data
+creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index
+creating /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index/packages
+copying resource/servo_motion -> /home/sabareesan-k-c/servo_ws/install/servo_motion/share/ament_index/resource_index/packages
+copying package.xml -> /home/sabareesan-k-c/servo_ws/install/servo_motion/share/servo_motion
+running install_egg_info
+Copying ../../build/servo_motion/servo_motion.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info
+running install_scripts
+Installing homing_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+Installing motion_controller_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+Installing teleop_jog_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log'

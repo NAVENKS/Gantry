@@ -1,0 +1,17 @@
+# Goal: home one or all axes using CiA 402 homing mode
+string  axis            # "X", "Y", "Z", or "ALL"
+int32   homing_method   # CiA 402 homing method (0x23 = index, 0x22 = neg limit, etc.)
+float64 homing_speed_mm_s      # speed during homing search
+float64 homing_speed_zero_mm_s # speed during zero search
+---
+# Result
+bool    success
+string  message
+float64 homed_pos_x    # raw encoder count stored as X home
+float64 homed_pos_y
+float64 homed_pos_z
+---
+# Feedback (published ~100ms)
+string  phase          # "SEARCHING", "ZEROING", "MOVING_TO_ORIGIN", "DONE"
+string  current_axis   # which axis is currently homing
+float64 current_pos_mm # current position in old mm frame

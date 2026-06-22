@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: servo-motion
+Version: 1.0.0
+Summary: CiA 402 motion controller node
+Maintainer: servo_dev
+Maintainer-email: servo@local
+License: MIT

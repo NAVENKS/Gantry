@@ -1,0 +1,27 @@
+running egg_info
+writing ../../build/servo_motion/servo_motion.egg-info/PKG-INFO
+writing dependency_links to ../../build/servo_motion/servo_motion.egg-info/dependency_links.txt
+writing entry points to ../../build/servo_motion/servo_motion.egg-info/entry_points.txt
+writing requirements to ../../build/servo_motion/servo_motion.egg-info/requires.txt
+writing top-level names to ../../build/servo_motion/servo_motion.egg-info/top_level.txt
+reading manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+writing manifest file '../../build/servo_motion/servo_motion.egg-info/SOURCES.txt'
+running build
+running build_py
+copying servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+copying servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion
+running install
+running install_lib
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/teleop_jog_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+copying /home/sabareesan-k-c/servo_ws/build/servo_motion/build/lib/servo_motion/motion_controller_node.py -> /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/teleop_jog_node.py to teleop_jog_node.cpython-312.pyc
+byte-compiling /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion/motion_controller_node.py to motion_controller_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/servo_motion/servo_motion.egg-info to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/python3.12/site-packages/servo_motion-1.0.0-py3.12.egg-info
+running install_scripts
+Installing homing_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+Installing motion_controller_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+Installing teleop_jog_node script to /home/sabareesan-k-c/servo_ws/install/servo_motion/lib/servo_motion
+writing list of installed files to '/home/sabareesan-k-c/servo_ws/build/servo_motion/install.log'

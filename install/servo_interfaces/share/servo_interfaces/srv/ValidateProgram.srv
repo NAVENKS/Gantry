@@ -1,0 +1,4 @@
+string ngc_text
+---
+bool     valid
+string[] errors

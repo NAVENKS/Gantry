@@ -1,0 +1,5 @@
+string ngc_text
+---
+bool   success
+string error_message
+string program_json

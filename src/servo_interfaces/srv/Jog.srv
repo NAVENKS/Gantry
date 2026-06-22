@@ -1,0 +1,6 @@
+string  axis
+float64 dist_mm
+float64 feed_mm_s
+---
+bool    success
+float64 final_pos_mm

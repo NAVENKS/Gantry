@@ -1,0 +1,58 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from servo_interfaces/action/HomeAxis.action
+// generated code does not contain a copyright notice
+
+
+module servo_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal: home one or all axes using CiA 402 homing mode")
+    struct HomeAxis_Goal {
+      @verbatim (language="comment", text=
+        "\"X\", \"Y\", \"Z\", or \"ALL\"")
+      string axis;
+
+      @verbatim (language="comment", text=
+        "CiA 402 homing method (0x23 = index, 0x22 = neg limit, etc.)")
+      int32 homing_method;
+
+      @verbatim (language="comment", text=
+        "speed during homing search")
+      double homing_speed_mm_s;
+
+      @verbatim (language="comment", text=
+        "speed during zero search")
+      double homing_speed_zero_mm_s;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct HomeAxis_Result {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "raw encoder count stored as X home")
+      double homed_pos_x;
+
+      double homed_pos_y;
+
+      double homed_pos_z;
+    };
+    @verbatim (language="comment", text=
+      "Feedback (published ~100ms)")
+    struct HomeAxis_Feedback {
+      @verbatim (language="comment", text=
+        "\"SEARCHING\", \"ZEROING\", \"MOVING_TO_ORIGIN\", \"DONE\"")
+      string phase;
+
+      @verbatim (language="comment", text=
+        "which axis is currently homing")
+      string current_axis;
+
+      @verbatim (language="comment", text=
+        "current position in old mm frame")
+      double current_pos_mm;
+    };
+  };
+};
